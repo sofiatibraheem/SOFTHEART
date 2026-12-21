@@ -1,0 +1,691 @@
+/*What We Do Section */
+.What-we-do{
+    background-color: #f4f8fc;
+    padding: 50px 20px;
+    text-align: center;
+}
+.What-we-do h2{
+    color: #10253f;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.section-intro{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.service-box{
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px
+         rgba(0, 0, 0, 0.1);
+}
+.service-box h3{
+    color: #087f8c;
+    font-size: 20px;
+}
+.service-box p{
+    color: #555;
+    line-height: 1.7;
+}
+/* How It Works Section */
+.how-it-works{
+    background-color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+}
+.how-it-works h2{
+    color: #10253f;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.how-intro{
+    color: #555555;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+.steps-cotainer{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.step-box{
+    background-color: #f4f8fc;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    border-bottom: 4px solid #087f8c;
+}
+.step-number{
+    display: inline-block;
+    color: #087f8c;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.step-box h3{
+    color: #10253f;
+    font-size: 19px;
+}
+.step-box p{
+    color: #555555;
+    line-height: 1.7;
+}
+/*Why Choose Veridox Section */
+.why-choose{
+    background-color: #10253f;
+    padding: 50px 20px;
+    text-align: center;
+}
+.why-choose h2{
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+.why-intro{
+    color: #e0e8f0;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+.benefits-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.benefit-box{
+    background-color: #ffffff;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    border-top: 4px solid #20a69a;
+}
+.benefit-box h3{
+    color: #087f8c;
+    font-size: 20px;
+}
+.benefit-box p{
+    color: #555555;
+    line-height: 1.7;
+}
+/* Register Now Section */
+.register-section{
+    background-color: #087f8c;
+    padding: 60px 20px;
+    text-align: center;
+}
+.register-section h2{
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.register-section p{
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+.register-btn{
+    display: inline-block;
+    background-color: #ffffff;
+    color: #10253f;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.register-btn:hover{
+    background-color: #10253f;
+    color: #ffffff;
+}
+/* Contact Us Section */
+.contact-section{
+    background-color: #f4f8fc;
+    padding: 50px 20px;
+    text-align: center;
+}
+.contact-section h2{
+    color: #10253f;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.contact-intro{
+    color: #555;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+.contact-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: left;
+    flex-wrap: wrap;
+}
+.contact-info,
+.contact-form{
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px
+        rgba(0, 0, 0, 0.08);
+    flex: 1 1 280px;
+}
+.contact-info h3{
+    color: #087f8c;
+}
+.contact-info p{
+    color: #555;
+    line-height: 1.8;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12ppx;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 15PX;
+}
+.contact-form textarea{
+    resize: vertical;
+}
+.contact-form button{
+    background-color: #087f8c;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contact-form button:hover{
+    background-color: #10253f;
+}
+/* Footer Section*/
+.footer{
+    background-color: #087f8c;
+    color: #ffffff;
+    padding: 40px 20px 15px;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+.footer-brand,
+.footer-links,
+.footer-contact{
+    flex: 1 1 200px;
+}
+.footer-brand h2{
+    color: #20a69a;
+    font-size: 28px;
+}
+.footer h3{
+    color: #20a69a;
+    margin-bottom: 15px;
+}
+.footer p{
+    color: #e0e8f0;
+    line-height: 1.7;
+}
+.footer a{
+    display: block;
+    color: #e0e8f0;
+    text-align: none;
+    margin-bottom: 10px;
+}
+.footer a:hover{
+    color: #20a69a;
+}
+.footer-bottom{
+    border-top: 1px solid #42536a;
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+/*Registration Page*/
+.reg-header{
+    background-color: #10253f;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.reg-header h2{
+    color: #20a69a;
+    margin: 0;
+}
+.reg-header a{
+    color: white;
+    text-decoration: none;
+}
+.reg-header a:hover{
+    color: #20a69a;
+}
+.registration-section{
+    background-color: #f4f8fc;
+    padding: 45px 20px;
+}
+.registration-heading{
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+.registration-heading h1{
+    color: #10253f;
+    font-size: 32px;
+}
+.registration-heading p {
+    color: #555;
+    line-height: 1.7;
+}
+.registration-form{
+    background-color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px
+        rgba(0, 0, 0, 0.08); 
+    box-sizing: border-box;
+}
+.registration-form h2{
+    color: #087f8c;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+.registration-form label{
+    display: block;
+    color: #10253f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.registration-form
+input:not([type="checkbox"]),
+.registration-form select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccd3dc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: white;
+}
+.registration-form input:focus,
+.registration-form select:focus{
+    outline: 2px solid #20a69a;
+    border-color: #087f8c;
+}
+.registration-form .consent{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 5px 0 22px;
+}
+.registration-form .consent input{
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+.registration-form button{
+    width: 100%;
+    padding: 14px;
+    background-color: #087f8c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.registration-form button:hover{
+    background-color: #10253f;
+}
+.form-note{
+    color: #666;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 18px;
+}
+.reg-footer{
+    background-color: #10253f;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+.reg-footer p{
+    margin: 0;
+}
+/*Mobile-friendly layout */
+@media (max-width: 600px){
+    .registration-heading h1{
+        font-size: 26px;
+    }
+    .registration-form{
+        padding: 22px;
+    }
+}
+/*Step 1: General website design */
+* {
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+h1, h2, h3{
+    color: #123b63;
+    line-height: 1.3;
+}
+p{
+    font-size: 16px;
+}
+a{
+    color: #1769aa;
+    text-decoration: none;
+}
+a:hover{
+    color: #0b3b66;
+}
+/* Step 2: Navigation bar */
+header{
+    background-color: #123b63;
+    color: white;
+    padding: 15px 40px;
+}
+header h1{
+    color: white;
+    margin: 0;
+    font-size: 28px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+nav a:hover{
+    background-color: #1769aa;
+    color: white;
+}
+/* Step 3: Welcome section */
+.welcome{
+    background: linear-gradient(135deg, #123b63, #1769aa);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.welcome h2{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.welcome p{
+    color: white;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+.welcome .btn{
+    display: inline-block;
+    background-color: #ffffff;
+    color: #123b63;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.welcome .btn:hover{
+    background-color: #e1edfa;
+}
+/* Delivery rider image */
+.rider-image{
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+/* Step 5: Arrange welcome content */
+.welcome-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.welcome-text{
+    flex: 1;
+    text-align: left;
+}
+.rider-image{
+    flex: 1;
+    width: 100%;
+    max-width: 450px;
+    height:300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+@media (max-width:700px){
+    .welcome-content{
+        flex-direction: column;
+        text-align: center;
+    }
+    .welcome-text{
+        text-align: center;
+    }
+    .rider-image{
+        max-width: 100%;
+    }
+}
+/* step 7: Our Services */
+.service{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+.service h3{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.services-intro{
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #555555;
+}
+.servicess-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.service-card{
+    background-color: #f4f7fb;
+    padding: 25px 20px;
+    border-radius: 12px;
+    border: 1px solid #dce6f1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+.service-card:hover{
+    transform: translateY(-5px);
+}
+.service-card h3{
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+.service-card p{
+    color: #555555;
+    font-size: 15px;
+}
+/* Responsive design for smaller screens */
+@media (max-width:900px){
+    .services-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width:550px){
+    .services-container{
+        grid-template-columns: 1fr;
+    }
+}
+.about-us{
+    padding: 70px 20px;
+    background-color: #ffffff;
+}
+.about-content{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.about-text{
+    flex: 1;
+}
+.about-text h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.about-text h3{
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+.about-text p{
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+.about-image{
+    flex: 1;
+}
+.about-image img{
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-btn{
+    display: inline-block;
+    background-color: #123b63;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.about-btn:hover{
+    background-color: #1769aa;
+    color: white;
+}
+@media (max-width:700px){
+    .about-content{
+        flex-direction: column;
+    }
+    .about-image img{
+        height: auto;
+    }
+}
+.conttact-us{
+    padding: 60px 20px;
+    background-color: #f4f7fb;
+    text-align: center;
+}
+.contact-us h2{
+    font-size: 32px;
+}
+.contact-container{
+    display: flex;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 35px auto 0;
+    text-align: left;
+}
+.contact-info,
+.conttact-form{
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce6f1;
+}
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+.contact-form button{
+    background-color: #123b63;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.contact-form button:hover{
+    background-color: #1769aa;
+}
+@media (max-width:700px){
+    .contact-container{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #142a43;
+}
+header{
+    background: #142a43;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+}
+.logo span{
+    color: #f39a35;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover{
+    color: #f39a35;
+}
+button, .main-btn{
+    background: #f39a35;
+    color: #142a43;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover, .main-btn:hover{
+    background: #e58420;
+}
+.hero{
+    min-height: 430px;
+    background: linear-gradient(rgba(12, 31, 52, 0.83),rgba(12, 31, 52, 0.83)), url(./men\ at\ work.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+.hero-content{
+    max-width: 600px;
+}
+.tagline{
+    color: #f39a35;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.hero h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero h1 span{
+    color: #f39a35;
+}
+.hero p{
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.main-btn{
+    display: inline-block;
+    text-decoration: none;
+}
+.search-section{
+    text-align: center;
+    padding: 45px 15px;
+}
+.search-section h2,
+.categories h2,
+.how h2{
+    margin-bottom: 20px;
+}
+.search-section input{
+    width: 60%;
+    max-width: 450px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.categories{
+    padding: 45px 6%;
+    text-align: center;
+}
+.categories > p{
+    margin-bottom: 25px;
+}
+.tool-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+.tool-card{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+.tool-card img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.tool-card h3{
+    margin: 15px 0 8px;
+}
+.tool-card p{
+    color: #666;
+    margin-bottom: 15px;
+}
+.tool-card h4{
+    color: #e58420;
+    margin-bottom: 15px;
+}
+.owner-section{
+    background: #142a43;
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+.owner-section p{
+    margin: 18px 0;
+}
+.how{
+    padding: 55px 6%;
+    text-rendering: center;
+}
+.steps{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+.steps div{
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+.steps h3{
+    color: #e58420;
+    margin-bottom: 12px;
+}
+footer{
+    background: #0d1d30;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+}
+footer p{
+    margin-top: 12px;
+    color: #ccc;
+}
+@media(max-width: 600px){
+    header{
+        justify-content: center;
+    }
+    nav{
+        justify-content: center;
+    }
+    .hero h1{
+        font-size: 36px;
+    }
+    .search-section input{
+        width: 100%;
+        margin-bottom: 12px;
+    }
+}

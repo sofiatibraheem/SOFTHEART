@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ul {
+  list-style-type: inline;
+  margin: 0;
+  padding : 0;
+}
+
+li {
+  display: inline;
+}
+
+p{
+    background-color:lightpink; 
+     padding: 100px;
+
+}
+<ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#Our Cakes">Our cake</a></li>
+  <li><a href="#About us">About Us</a></li>
+  <li><a href="#Gallery">Gallery</a></li>
+  <li><a href="#Testimonials">  <li>Testimonials</a></li>
+  <li><a href="#Contacts">Contacts</a></li>
+</ul>
+
+</body>
+</html>
+

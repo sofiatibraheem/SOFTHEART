@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Register | Veridoxa</title>
+    <!-- Connet External CSS -->
+    <link rel="stylesheet" href="./Veridoxa.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <header class="reg-header">
+        <h2>Veridoxa</h2>
+        <a href="dext.html">Back to Home</a>
+    </header>
+    <!-- Registration Section -->
+    <section class="registration-section">
+        <div class="registration-heading">
+            <h1>Create Your Account</h1>
+            <p>Welcome to Veridoxa!
+                Complete the form below to begin your dispatch registration process.
+            </p>
+        </div>
+        <form class="registration-form" action="#" method="post">
+            <h2>Registration Details</h2>
+            <label for="user-type">I want to register as:</label>
+            <select id="user-type" name="user_type" required>
+                <option value="">Choose an option</option>
+                <option value="rider">Dispatch Rider</option>
+                <option value="company">Dispatch Company</option>
+            </select>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g.09037697645"required>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" id="email" name="email" placeholder="Enter your email address" required>
+            <label for="state">State of Operation</label>
+            <select id="state"required>
+                <option value="">Select your state</option>
+                <option>Lagos</option>
+                <option>Abuja(FCT)</option>
+                <option>Oyo</option>
+                <option>Kano</option>
+                <option>River</option>
+                <option>Ogun</option>
+                <option>Enugu</option>
+                <option>Other</option>
+            </select>
+            <label for="business">Business Name(if applicable)</label>
+            <input type="text" id="bussiness" name="bussiness" placeholder="Enter your business name">
+            <label for="service">Registration Service</label>
+            <select id="service" name="service" required>
+                <option value="">Choose a service</option>
+                <option value="application">Licence Application Support</option>
+                <option value="verifiction">Document verifiction</option>
+                <option value="management">Licence Record Management</option>
+            </select>
+            <label class="consent">
+                <input type="checkbox" name="cosent" required>I agree to the privacy policy and consent
+                to the use of my information for this registration process.
+            </label>
+            <button type="submit">Submit Registration</button>
+            <p class="form-note">Submitting this form does not mean that an 
+                official licence has been issued
+            </p>
+        </form>
+    </section>
+    <!-- Footer -->
+    <footer class="reg-footer">
+        <p>&copy; 2026 Veridoxa.All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

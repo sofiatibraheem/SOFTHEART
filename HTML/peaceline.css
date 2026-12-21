@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+      background: #b5bfce;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+}
+.poster {
+    width: 100%;
+    max-width: 700px;
+    min-height: 950px;
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    background: 
+    radial-gradient(circle at 50% 0%, #1260c9, transparent 35%),
+    radial-gradient(circle at 10% 40%,#6500a8, transparent 30%),
+    radial-gradient(circle at 90% 60%,#3c006c, transparent 30%),
+    linear-gradient(#08051b,#13021b,#000);
+    border: 5px solid #e7a91b;
+    box-shadow: 0 0 30px gold;
+}
+/*confetti*/
+.confetti{
+    font-size: 35px;
+    margin-bottom: 5px;
+    letter-spacing: 15px;
+}
+/*Crown*/
+.crown{
+    font-size: 75px;
+    margin-bottom: -10px;
+    filter:drop-shadow(0 0 10px gold):
+}
+/*Main heading*/
+.main-title{
+    background: linear-gradient(
+        90deg,
+        #8d5300,
+        #fff3b0,
+        #d18b00
+    );
+    padding: 15px 5px;
+    border: 5px solid gold;
+    border-radius: 20px;
+    box-shadow: 0 0 20px orange;
+}
+.main-title h1{
+    font-size: clamp(35px, 8vw, 65px);
+    color: #080808;
+    font-weight: 900;
+    text-shadow: 2px 3px 3px white;
+}
+/*Party heading*/
+.party-title{
+    margin-top: 35px;
+    position: relative;
+    z-index: 2;
+}
+.party-title h2{
+    font-size: clamp(30px, 7vw, 55px);
+    color: white;
+    text-shadow: 3px 3px 8px gold;
+}
+.party-title h3{
+    font-size: clamp(65px, 13vw, 110px);
+    font-weight: 900;
+    color: #ffbd00;
+    -webkit-text-stroke: 2px #fff0a0;
+    text-shadow: 5px 6px 5px #8b4200;
+}
+/* Disco balls*/
+.disco{
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    font-size: 65px;
+}
+.bottom-disco{
+    position: absolute;
+    bottom: 65px;
+    right: 20px;
+    font-size: 60px;
+}
+/*Speakers */
+.speaker{
+    position: absolute;
+    top: 400px;
+    width: 85px;
+    height: 230px;
+    background: linear-gradient(90deg, #080808, #444, #090909);
+    border: 3px solid #a77a32;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 1;
+}
+.left{
+    left: 5px;
+}
+.right{
+    right: 5px;
+}
+.circle{
+    width: 55px;
+    height: 55px;
+    border: 5px solid #c58a24;
+    background: radial-gradient(circle, #777, #080808 65%);
+    border-radius: 50%;
+}
+.circle.small{
+    width: 35px;
+    height: 35px;
+}
+/*Champagne */
+.champagne{
+    font-size: 65px;
+    margin: 15px 0;
+    position: relative;
+    z-index: 2;
+}
+/* Thank you */
+.thank-you{
+    position: relative;
+    z-index: 2;
+    margin-top: 10px;
+}
+.thank-you h2{
+    font-family: cursive;
+    font-size: clamp(45px, 9vw, 75px);
+    color: #ffdb32;
+    text-shadow: 0 0 15px orange;
+}
+.thank-you p{
+    font-size: clamp(15px, 3vw, 21px);
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+.thank-you span{
+    color: #ffdc00;
+}
+/* Closing banner */
+.closing{
+    background: linear-gradient(90deg, #e4a900, #fff000, #d99a00);
+    color: #080808;
+    padding: 20px 10px;
+    margin: 25px 0;
+    transform: rotate(-2deg);
+    border-radius: 15px;
+    box-shadow: 0 0 15px gold;
+    position: relative;
+    z-index: 2;
+}
+.closing h2{
+    font-size: clamp(
+        30px, 7vw, 55px
+    );
+    font-weight: 900;
+}
+.closing p{
+    font-family: cursive;
+    font-size: clmap(25px, 5vw, 40px);
+}
+/* Footer */
+footer{
+    font-size: clamp(11px, 2.5vw, 17px);
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 35px;
+    position: relative;
+    z-index: 2;
+}
+/* Mobile design */
+@media(max-width:480px){
+    .poster{
+        min-height: 850px;
+        padding: 20px 10px;
+    }
+    .speaker{
+        width: 48px;
+        height: 150px;
+        top: 350px;
+    }
+    .circle{
+        width: 30px;
+        height: 30px;
+    }
+    .circle.small{
+        width: 20px;
+        height: 20px;
+    }
+    .disco{
+        font-size: 40px;
+    }
+    footer{
+        letter-spacing: 1px;
+    }
+}
