@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/quiz.css">
+    <script src="./script/quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>CodeMaster <span>Quiz</span></h1>
+       <p>Learn coding. Test your knowledge. Become a master.</p>
+    </header>
+    <main>
+        <section id="home" class="panel">
+            <h2>Welcome, Future Developer!</h2> 
+            <p>Choose a subject and test your coding knowledge.</p>
+            <input type="text" id="studentName" placeholder="Enter your name">
+            <h3>Choose your subject</h3>
+            <div class="subject">
+                <button onclick="startQuiz('HTML')">HTML</button>
+                <button onclick="startQuiz('CSS')">CSS</button>
+                <button onclick="startQuiz('JavaScript')">JavaScript</button>
+                <button onclick="startQuiz('Python')">Python</button>
+            </div>
+        </section>
+        <section id="Quiz" class="panel hidden">
+            <div class="quiz-top">
+                <span id="subjectName"></span>
+                <span id="timer">Time: 60s</span>
+            </div>
+            <p id="progress"></p>
+            <h2 id="question"></h2>
+            <div id="answer"></div>
+            <button id="nextBtn" onclick="nextQuestion()" disabled>
+                Next question
+            </button>
+        </section>
+        <section id="result" class="panel hidden">
+            <h2>Quiz Completed!</h2>
+            <h3 id="greeting"></h3>
+            <p id="finalScore"></p>
+            <p id="message"></p>
+            <button onclick="location.reload()">Try Again</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;2026 CodeMaster Quiz. All right reserved.</p>
+</body>
+</html>
